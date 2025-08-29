@@ -1,0 +1,142 @@
+body {
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #050528;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+
+.navbar-left {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar-right {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar-right a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.main-content {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.intro-section {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  margin: auto;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  color: #050528;
+  border: 2px solid #050528;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.section {
+  margin-bottom: 3rem;
+}
+
+h2 {
+  border-left: 5px solid #ffffff;
+  padding-left: 1rem;
+  color: #ffffff;
+}
+
+.card {
+  background: linear-gradient(135deg, #0b0b3b, #050528);
+  color: #fff;
+  padding: 1.5rem;
+  border-radius: 15px;
+  margin-top: 1rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.tag {
+  display: inline-block;
+  background-color: #4caf50;
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.date {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin: 0.5rem 0;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+.two-columns {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.skills {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.centered {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.footer {
+  background-color: #050528;
+  color: white;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-links,
+.footer-social {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer a {
+  color: #ffa500;
+  text-decoration: none;
+}

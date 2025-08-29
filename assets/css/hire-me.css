@@ -1,0 +1,165 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background: #f4f4f4;
+  color: #ecf0f1;
+}
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(90deg, #0d0d3b, #06061f);
+  padding: 1rem 0;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+.navbar .logo {
+  font-weight: 900;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.navbar .menu a {
+  color: #f39c12;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar .menu a:hover {
+  color: #f1c40f;
+}
+
+/* FORMULARIO */
+.main-content {
+  padding: 4rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contacto {
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+}
+
+.contacto h2 {
+  margin-bottom: 2rem;
+  color: #0d0d3b;
+}
+
+.form-container {
+  background: linear-gradient(135deg, #0d0d3b, #06061f);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+label {
+  text-align: left;
+  color: #f39c12;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  padding: 0.75rem;
+  border: 1px solid #f39c12;
+  background-color: #0a0a2b;
+  color: white;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #f1c40f;
+  background-color: #12124a;
+}
+
+button {
+  padding: 0.75rem;
+  background: linear-gradient(45deg, #f39c12, #f1c40f);
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #0d0d3b;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+/* FOOTER */
+.footer {
+  background: #06061f;
+  padding: 2rem 1rem;
+  color: #ccc;
+}
+
+.footer .container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-links a {
+  margin: 0 1rem;
+  color: #f39c12;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #f1c40f;
+}
+
+.footer-social a {
+  margin: 0 0.5rem;
+  color: #f39c12;
+  font-size: 1.5rem;
+}
+
+.footer-social a:hover {
+  color: #f1c40f;
+}
+
+/* RESPONSIVO */
+@media (min-width: 768px) {
+  .footer .container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
